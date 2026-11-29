@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020024,50:090979,100:00F7FF&height=220&section=header&text=Pedro%20Dalto%C3%A9&fontSize=48&fontColor=00F7FF&fontAlignY=35&desc=Creative%20Software%20Architect%20%40%20Cakto&descAlignY=52&descSize=18&descColor=e6e6f0&animation=fadeIn"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020024,50:090979,100:00F7FF&height=220&section=header&text=Pedro%20Dalto%C3%A9&fontSize=48&fontColor=00F7FF&fontAlignY=35&desc=Creative%20Software%20Architect%20%40%20o&descAlignY=52&descSize=18&descColor=e6e6f0&animation=fadeIn"/>
 
 <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=20&duration=2500&pause=900&color=00F7FF&center=true&vCenter=true&width=700&lines=Mobile+%7C+Web+%7C+Security+%7C+Fintech;React+Native+%7C+React+%7C+Next.js;Cybersecurity+Operations+%28in+progress%29;Access+Granted+%F0%9F%94%90" />
 
