@@ -1,11 +1,11 @@
 <svg width="380" height="310" viewBox="0 0 380 310" xmlns="http://www.w3.org/2000/svg">
   <rect width="380" height="310" rx="10" fill="#0a0e27" stroke="#00F7FF" stroke-width="1"/>
   <text x="20" y="28" fill="#00F7FF" font-size="16" font-weight="bold" font-family="JetBrains Mono, monospace">Most Used Languages (incl. private)</text>
-  <rect x="20" y="50" width="340" height="8" rx="4" fill="#1a1f3a"/><rect x="20" y="50" width="180.3264973368836" height="8" fill="#3572A5"/><rect x="200.3264973368836" y="50" width="84.44977559478572" height="8" fill="#3178c6"/><rect x="284.7762729316693" y="50" width="58.213912167004025" height="8" fill="#f1e05a"/><rect x="342.99018509867335" y="50" width="7.926918412281589" height="8" fill="#e34c26"/><rect x="350.9171035109549" y="50" width="4.130735399531097" height="8" fill="#563d7c"/><rect x="355.047838910486" y="50" width="2.595220123335506" height="8" fill="#8b8b8b"/><rect x="357.6430590338215" y="50" width="1.4223490668885166" height="8" fill="#8b8b8b"/><rect x="359.06540810071" y="50" width="0.4384962967003084" height="8" fill="#8b8b8b"/>
+  <rect x="20" y="50" width="340" height="8" rx="4" fill="#1a1f3a"/><rect x="20" y="50" width="180.4326155146054" height="8" fill="#3572A5"/><rect x="200.4326155146054" y="50" width="84.37843095646194" height="8" fill="#3178c6"/><rect x="284.81104647106736" y="50" width="58.18271733996372" height="8" fill="#f1e05a"/><rect x="342.9937638110311" y="50" width="7.921633117379858" height="8" fill="#e34c26"/><rect x="350.915396928411" y="50" width="4.127719149585667" height="8" fill="#563d7c"/><rect x="355.0431160779967" y="50" width="2.6005608068766364" height="8" fill="#8b8b8b"/><rect x="357.6436768848733" y="50" width="1.4214007116916139" height="8" fill="#8b8b8b"/><rect x="359.0650775965649" y="50" width="0.4382039280747163" height="8" fill="#8b8b8b"/>
   
   <circle cx="26" cy="81" r="5" fill="#3572A5"/>
   <text x="40" y="85" fill="#e6e6f0" font-size="13" font-family="JetBrains Mono, monospace">Python</text>
-  <text x="360" y="85" fill="#7a7f9e" font-size="13" font-family="JetBrains Mono, monospace" text-anchor="end">53.0%</text>
+  <text x="360" y="85" fill="#7a7f9e" font-size="13" font-family="JetBrains Mono, monospace" text-anchor="end">53.1%</text>
   <circle cx="26" cy="111" r="5" fill="#3178c6"/>
   <text x="40" y="115" fill="#e6e6f0" font-size="13" font-family="JetBrains Mono, monospace">TypeScript</text>
   <text x="360" y="115" fill="#7a7f9e" font-size="13" font-family="JetBrains Mono, monospace" text-anchor="end">24.8%</text>
