@@ -1,17 +1,17 @@
 <svg width="380" height="310" viewBox="0 0 380 310" xmlns="http://www.w3.org/2000/svg">
   <rect width="380" height="310" rx="10" fill="#0a0e27" stroke="#00F7FF" stroke-width="1"/>
   <text x="20" y="28" fill="#00F7FF" font-size="16" font-weight="bold" font-family="JetBrains Mono, monospace">Most Used Languages (incl. private)</text>
-  <rect x="20" y="50" width="340" height="8" rx="4" fill="#1a1f3a"/><rect x="20" y="50" width="180.28449436997357" height="8" fill="#3572A5"/><rect x="200.28449436997357" y="50" width="80.89227150063321" height="8" fill="#3178c6"/><rect x="281.1767658706068" y="50" width="58.657476867673765" height="8" fill="#f1e05a"/><rect x="339.8342427382806" y="50" width="8.29820268617776" height="8" fill="#e34c26"/><rect x="348.13244542445835" y="50" width="4.194495020178995" height="8" fill="#563d7c"/><rect x="352.32694044463733" y="50" width="2.526837135292642" height="8" fill="#8b8b8b"/><rect x="354.85377757992995" y="50" width="2.049308513359328" height="8" fill="#701516"/><rect x="356.9030860932893" y="50" width="1.3842399920671364" height="8" fill="#8b8b8b"/>
+  <rect x="20" y="50" width="340" height="8" rx="4" fill="#1a1f3a"/><rect x="20" y="50" width="181.03000987273532" height="8" fill="#3572A5"/><rect x="201.03000987273532" y="50" width="80.62624068583322" height="8" fill="#3178c6"/><rect x="281.65625055856856" y="50" width="58.33673276538049" height="8" fill="#f1e05a"/><rect x="339.99298332394903" y="50" width="8.21260241194887" height="8" fill="#e34c26"/><rect x="348.2055857358979" y="50" width="4.156477661566478" height="8" fill="#563d7c"/><rect x="352.3620633974644" y="50" width="2.5007714967570727" height="8" fill="#8b8b8b"/><rect x="354.86283489422146" y="50" width="2.029460183422988" height="8" fill="#701516"/><rect x="356.89229507764446" y="50" width="1.380530026065693" height="8" fill="#8b8b8b"/>
   
   <circle cx="26" cy="81" r="5" fill="#3572A5"/>
   <text x="40" y="85" fill="#e6e6f0" font-size="13" font-family="JetBrains Mono, monospace">Python</text>
-  <text x="360" y="85" fill="#7a7f9e" font-size="13" font-family="JetBrains Mono, monospace" text-anchor="end">53.0%</text>
+  <text x="360" y="85" fill="#7a7f9e" font-size="13" font-family="JetBrains Mono, monospace" text-anchor="end">53.2%</text>
   <circle cx="26" cy="111" r="5" fill="#3178c6"/>
   <text x="40" y="115" fill="#e6e6f0" font-size="13" font-family="JetBrains Mono, monospace">TypeScript</text>
-  <text x="360" y="115" fill="#7a7f9e" font-size="13" font-family="JetBrains Mono, monospace" text-anchor="end">23.8%</text>
+  <text x="360" y="115" fill="#7a7f9e" font-size="13" font-family="JetBrains Mono, monospace" text-anchor="end">23.7%</text>
   <circle cx="26" cy="141" r="5" fill="#f1e05a"/>
   <text x="40" y="145" fill="#e6e6f0" font-size="13" font-family="JetBrains Mono, monospace">JavaScript</text>
-  <text x="360" y="145" fill="#7a7f9e" font-size="13" font-family="JetBrains Mono, monospace" text-anchor="end">17.3%</text>
+  <text x="360" y="145" fill="#7a7f9e" font-size="13" font-family="JetBrains Mono, monospace" text-anchor="end">17.2%</text>
   <circle cx="26" cy="171" r="5" fill="#e34c26"/>
   <text x="40" y="175" fill="#e6e6f0" font-size="13" font-family="JetBrains Mono, monospace">HTML</text>
   <text x="360" y="175" fill="#7a7f9e" font-size="13" font-family="JetBrains Mono, monospace" text-anchor="end">2.4%</text>
