@@ -9,7 +9,7 @@
 <a href="https://www.linkedin.com/in/pedrogdaltoe"><img src="https://img.shields.io/badge/LinkedIn-05070d?style=for-the-badge&logo=linkedin&logoColor=00FF9C&labelColor=05070d"/></a>
 <a href="https://medium.com/@pedro_daltoe"><img src="https://img.shields.io/badge/Medium-05070d?style=for-the-badge&logo=medium&logoColor=00FF9C&labelColor=05070d"/></a>
 <a href="https://discord.gg/pedrogdaltoe"><img src="https://img.shields.io/badge/Discord-05070d?style=for-the-badge&logo=discord&logoColor=00FF9C&labelColor=05070d"/></a>
-<img src="https://komarev.com/ghpvc/?username=pedrodaltoe&color=00FF9C&style=for-the-badge&label=%3E_+VISITORS"/>
+<img src="https://komarev.com/ghpvc/?username=pedrodaltoe&color=00FF9C&style=for-the-badge&label=VISITORS"/>
 
 </div>
 
@@ -82,8 +82,6 @@ focus:     arquitetura · DX · performance
 ## `~$ top --activity`
 
 <div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=pedrodaltoe&bg_color=05070d&color=00FF9C&line=00FF9C&point=00F7FF&area=true&area_color=00FF9C&hide_border=true&custom_title=%3E_%20commit_traffic.log" width="100%"/>
 
 <img src="https://streak-stats.demolab.com?user=pedrodaltoe&hide_border=true&background=05070d&ring=00FF9C&fire=00FF9C&currStreakLabel=00FF9C&sideLabels=9ad1ff&dates=5f7f70&sideNums=eafff5&currStreakNum=eafff5&stroke=00FF9C33" width="70%"/>
 
